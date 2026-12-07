@@ -359,7 +359,7 @@ class MainActivity : AppCompatActivity() {
                 }
             }
         }
-        label("Demo only: the first time you log in, your password is saved to your profile. You can change it in Settings.")
+        label("DEMO ONLY (Use the following to login)\nEmail: 'test@kennesaw.edu'\nPassword: 'LoginPass123'")
     }
 
     private fun dashboard() {
